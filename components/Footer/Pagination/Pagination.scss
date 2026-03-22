@@ -1,0 +1,12 @@
+@import '~/assets/scss/variables.scss';
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+}
+.pagination__info {
+  font-size: 14px;
+  color: #757575;
+}

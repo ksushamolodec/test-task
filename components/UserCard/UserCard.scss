@@ -1,0 +1,117 @@
+@import '~/assets/scss/variables.scss';
+
+.user-card {
+  margin-bottom: 12px;
+  transition: box-shadow 0.2s;
+
+  &:hover {
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  }
+
+  &__container {
+    display: flex;
+    align-items: center;
+    padding: 16px;
+    gap: 16px;
+  }
+
+  &__avatar {
+    flex-shrink: 0;
+  }
+
+  &__info {
+    flex: 1;
+    min-width: 0;
+  }
+
+  &__row {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    margin-bottom: 6px;
+    justify-content: flex-start;
+    word-break: break-word;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  &__stats {
+    display: flex;
+    gap: 24px;
+    margin-left: auto;
+    flex-shrink: 0;
+  }
+
+  &__stat {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+  }
+
+  &__name {
+    font-weight: 600;
+    font-size: 16px;
+  }
+
+  &__phone {
+    font-size: 14px;
+    color: $text-caption;
+    word-break: break-word;
+  }
+
+  &__label {
+    font-size: 12px;
+    color: $text-caption;
+    text-transform: lowercase;
+  }
+
+  &__value {
+    font-size: 14px;
+    word-break: break-word;
+  }
+
+  &__city {
+    cursor: pointer;
+    color: $color-accent;
+    text-decoration: underline;
+    &:hover {
+      opacity: 0.8;
+    }
+  }
+
+  &__button {
+    flex-shrink: 0;
+  }
+  
+  @media (max-width: 768px) {
+    &__container {
+      flex-wrap: wrap;
+      align-items: flex-start;
+    }
+
+    &__stats {
+      margin-left: 0;
+      width: 100%;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    &__stat {
+      flex: 1;
+      align-items: center;
+    }
+
+    &__row {
+      gap: 6px 12px;
+    }
+
+    &__info {
+      width: calc(100% - 64px);
+    }
+  }
+}

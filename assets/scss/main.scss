@@ -1,0 +1,24 @@
+@import 'variables';
+
+.v-main {
+  padding-top: 0 !important;
+  margin-top: 0 !important;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+#__nuxt, #__layout {
+  height: 100%;
+}
+
+@import '~/components/ThemeToggle/ThemeToggle.scss';
+@import '~/components/Sidebar/Sidebar.scss';
+@import '~/components/Header/Header.scss';
+@import '~/components/Footer/Footer.scss';
+@import '~/components/UserCard/UserCard.scss';
+@import '~/components/SkeletonCard/SkeletonCard.scss';
+@import 'layouts/_default'
+

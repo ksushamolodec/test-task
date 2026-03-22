@@ -1,0 +1,20 @@
+{
+  "name": "task-test",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "nuxt",
+    "build": "nuxt build",
+    "start": "nuxt start",
+    "generate": "nuxt generate"
+  },
+  "dependencies": {
+    "@nuxtjs/vuetify": "^1.12.3",
+    "nuxt": "^2.18.1",
+    "vuetify": "^2.7.2"
+  },
+  "devDependencies": {
+    "sass": "~1.32.13",
+    "sass-loader": "^10.1.1"
+  }
+}

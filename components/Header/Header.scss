@@ -1,0 +1,70 @@
+@import '~/assets/scss/variables.scss';
+
+.header {
+  padding-top: 0 !important;      
+  padding-left: 16px;             
+  padding-right: 16px;
+  padding-bottom: 16px;
+  background-color: inherit;
+  border-bottom: 1px solid v-bind('$vuetify.theme.dark ? "rgba(255,255,255,0.12)" : "#EEEEEE"');
+
+  &__container {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    flex-wrap: wrap;
+
+    @import '~/assets/scss/variables.scss';
+
+.city-filter {
+  flex: 1;
+  min-width: 250px;
+
+  ::v-deep .v-field {
+    border-radius: 0 !important;
+    border: 1px solid $color-secondary !important;
+    background-color: $color-primary !important;
+    transition: border-color 0.2s, background-color 0.2s;
+    box-shadow: none !important;
+  }
+
+  ::v-deep .v-field--focused {
+    border-color: $color-accent !important;
+    box-shadow: none !important;
+  }
+
+  ::v-deep .v-field__input {
+    min-height: 40px !important;
+    padding: 8px 12px !important;
+  }
+
+  ::v-deep .v-field__outline {
+    display: none !important;
+  }
+
+  ::v-deep .v-chip {
+    background-color: $color-accent !important;
+    color: $text-primary !important;
+    border-radius: 0 !important;
+    font-size: 12px;
+    height: 24px;
+  }
+
+  // Тёмная тема
+  .theme--dark & {
+    ::v-deep .v-field {
+      border-color: rgba(255, 255, 255, 0.12) !important;
+      background-color: #2d2d2d !important;
+    }
+    ::v-deep .v-field--focused {
+      border-color: $color-accent !important;
+    }
+  }
+}
+
+    @media (max-width: 768px) {
+      flex-direction: column;
+      align-items: stretch;
+    }
+  }
+}

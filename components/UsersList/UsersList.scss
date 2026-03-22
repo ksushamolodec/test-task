@@ -1,0 +1,25 @@
+@import '~/assets/scss/variables.scss';
+
+.users-list {
+  padding: 20px;
+}
+
+.users-list__content {
+  margin-top: 20px;
+}
+
+.users-list__pagination {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+}
+.users-list__content {
+  max-height: 85vh;   
+  overflow-y: auto;   
+}
+
+@media (max-width: 768px) {
+  .users-list__header {
+    position: static; 
+  }
+}
